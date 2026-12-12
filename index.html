@@ -804,7 +804,7 @@
     /* =======================================================
        2. BLOCKCHAIN & STORAGE CONFIGURATION
        ======================================================= */
-    const CONTRACT_ADDRESS = "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9";
+    const CONTRACT_ADDRESS = "0xbf2d22B778f810Cb023746DCA9e6C7f13cF970f9";
     const HARDHAT_PRIVATE_KEY = "0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80";
     const STORAGE_KEY = "AETHERIA_PERSISTENT_BOOKS_V3";
 
@@ -911,7 +911,7 @@
       renderShelves(getLocalArchive());
 
       try {
-        provider = new ethers.JsonRpcProvider("http://127.0.0.1:8545");
+        provider = new ethers.JsonRpcProvider("https://ethereum-sepolia-rpc.publicnode.com");
         wallet = new ethers.Wallet(HARDHAT_PRIVATE_KEY, provider);
         contract = new ethers.Contract(CONTRACT_ADDRESS, CONTRACT_ABI, wallet);
 
