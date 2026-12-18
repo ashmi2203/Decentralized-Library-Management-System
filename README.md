@@ -1,13 +1,20 @@
-# Sample Hardhat Project
+## Live Demo
+- **Frontend (Vercel):** https://decentralized-library-management-sy-ten.vercel.app
+- **Smart Contract (Sepolia Testnet):** `0xbf2d22B7...13cF970f9` *(update with full address if desired)*
 
-This project demonstrates a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a script that deploys that contract.
+## Tech Stack
+- **Blockchain:** Solidity, Hardhat, Ethers.js (Sepolia Testnet)
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Deployment:** Vercel
 
-Try running some of the following tasks:
+## Local Setup
+```bash
+git clone [https://github.com/ashmi2203/Decentralized-Library-Management-System.git](https://github.com/ashmi2203/Decentralized-Library-Management-System.git)
+cd Decentralized-Library-Management-System
+npm install
 
-```shell
-npx hardhat help
-npx hardhat test
-REPORT_GAS=true npx hardhat test
-npx hardhat node
-npx hardhat run scripts/deploy.js
-```
+# Compile smart contracts
+npx hardhat compile
+
+# Deploy to Sepolia (requires .env with ALCHEMY_URL and PRIVATE_KEY)
+npx hardhat run scripts/deploy.js --network sepolia
